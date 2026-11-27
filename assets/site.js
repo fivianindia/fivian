@@ -1,6 +1,6 @@
 (function(){
-var KEY='fivian_cart_v2',WA='919088055818';
-try{localStorage.removeItem('fivian_cart')}catch(e){}
+var KEY='fivian_cart_v3',WA='919088055818';
+try{localStorage.removeItem('fivian_cart');localStorage.removeItem('fivian_cart_v2')}catch(e){}
 var cart={};try{cart=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 var rs=function(n){return'\u20B9'+n};
