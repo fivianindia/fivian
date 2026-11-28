@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Poppins:wght@400;500;600;700;800&display=swap');
 :root{--cream:#FAF6F0;--card:#fff;--red:#C8102E;--dk:#2B1B17;--mid:#4A352F;--mut:#665A55;--ln:#E8E1D9;--sf:'Libre Baskerville',Georgia,serif;--sn:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{background:var(--cream);color:var(--dk);font-family:var(--sn);line-height:1.55;-webkit-text-size-adjust:100%}
@@ -95,3 +96,9 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
 .fol .btn::before{content:"";width:17px;height:17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Ccircle cx='17.5' cy='6.5' r='1' fill='white' stroke='none'/%3E%3C/svg%3E") center/contain no-repeat}
 .fol .lnk{color:#8A6A5A}
 .fol .x{color:#5A2E17;z-index:1}
+
+:root{--sf:'Fraunces',Georgia,serif;--sn:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+.hero h1,.ph1 h1,.st,.gt,.bs h3,.story h3,.bh h3,.bx h3,.fol h3,.logo span,footer h2{font-style:normal;font-weight:700;letter-spacing:-.3px}
+.tw{padding:30px 22px;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.tw>div{display:flex;flex-direction:column;align-items:center;gap:12px}
+.tw p{margin:0}
