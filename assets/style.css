@@ -84,3 +84,14 @@ footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;back
 .ov{backdrop-filter:blur(4px)}.bx{background:linear-gradient(180deg,#fff,#FFFAF2)}
 .fol{text-align:center;position:relative;padding-top:38px}.fol .x{position:absolute;top:10px;right:14px}.fol h3{font-family:var(--sf);font-style:italic;font-size:1.5rem;margin:0 18px 10px}.fol p{margin-bottom:18px}
 .ok{color:#0F8640;font-weight:600;font-size:.9rem;margin-bottom:10px}
+.bx.fol{background:linear-gradient(160deg,#FFF6EC 0%,#FBE3CF 60%,#F6CDAE 100%);border:1.5px solid var(--gold);padding-top:84px;box-shadow:0 18px 50px rgba(43,27,23,.35)}
+.fol::before{content:"";position:absolute;top:22px;left:50%;width:46px;height:46px;margin-left:-23px;background:var(--grad);border-radius:12px;transform:rotate(45deg);box-shadow:0 6px 14px rgba(200,16,46,.35)}
+.fol::after{content:"F";position:absolute;top:22px;left:50%;width:46px;height:46px;margin-left:-23px;display:flex;align-items:center;justify-content:center;color:#fff;font:700 1.55rem var(--sf);pointer-events:none}
+.fol h3{color:#5A2E17}
+.fol p{color:var(--mid)}
+.fol p b{color:var(--red)}
+.fol .btn{background:var(--grad);color:#fff;display:inline-flex;align-items:center;gap:8px;padding:12px 26px;box-shadow:0 8px 18px rgba(200,16,46,.3)}
+.fol .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.fol .btn::before{content:"";width:17px;height:17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2'%3E%3Crect x='3' y='3' width='18' height='18' rx='5'/%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Ccircle cx='17.5' cy='6.5' r='1' fill='white' stroke='none'/%3E%3C/svg%3E") center/contain no-repeat}
+.fol .lnk{color:#8A6A5A}
+.fol .x{color:#5A2E17;z-index:1}
