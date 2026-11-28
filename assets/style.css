@@ -141,3 +141,6 @@ footer h2{margin-bottom:4px}
 .soc{margin-bottom:24px}
 .pl{padding-top:18px;margin-bottom:16px}
 .grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+/* Red primary buttons */
+.btn:not(.alt):not(.wab),.add{background:var(--grad);color:#fff;box-shadow:0 6px 14px rgba(200,16,46,.22)}
+.btn:not(.alt):not(.wab):hover,.add:hover{background:var(--grad);filter:brightness(1.08)}
