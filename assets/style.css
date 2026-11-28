@@ -145,3 +145,4 @@ footer h2{margin-bottom:4px}
 .btn:not(.alt):not(.wab),.add{background:var(--grad);color:#fff;box-shadow:0 6px 14px rgba(215,31,51,.22)}
 .btn:not(.alt):not(.wab):hover,.add:hover{background:var(--grad);filter:brightness(1.08)}
 .logo img{height:44px;width:44px}
+@media(max-width:799px){nav{padding-right:28px;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}nav.end{-webkit-mask-image:none;mask-image:none}nav.mid{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 82%,transparent)}nav.end.mid{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}}
