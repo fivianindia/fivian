@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.fivian.in/</loc></url>
-  <url><loc>https://www.fivian.in/chocolates/</loc></url>
-  <url><loc>https://www.fivian.in/truffles/</loc></url>
-  <url><loc>https://www.fivian.in/dates/</loc></url>
-  <url><loc>https://www.fivian.in/milkshakes/</loc></url>
-  <url><loc>https://www.fivian.in/nuts/</loc></url>
-  <url><loc>https://www.fivian.in/about/</loc></url>
+  <url><loc>https://www.fivian.in/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/chocolates/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/truffles/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/dates/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/milkshakes/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/nuts/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/about/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/blog/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://www.fivian.in/blog/kunafa-chocolate-kolkata/</loc><lastmod>2026-11-29</lastmod></url>
 </urlset>
