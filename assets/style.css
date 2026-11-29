@@ -185,3 +185,4 @@ footer h2{margin-bottom:4px}
 .yt .play::after{content:"";position:absolute;left:27px;top:21px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #fff}
 .yt-frame{width:100%;aspect-ratio:9/16;border:0;border-radius:16px;display:block;background:#000}
 .vid .yt,.vid .yt-frame{max-width:300px;margin:0 auto}
+.post .cap{font-size:.82rem;color:var(--mut);text-align:center;margin:-14px 0 20px}
