@@ -200,3 +200,17 @@ footer h2{margin-bottom:4px}
 .lt-ig{margin-top:auto;font-weight:600;color:var(--red);font-size:.9rem}
 @media(min-width:760px){.ltl .lt{flex-direction:row}.ltl .lt-img{flex:0 0 42%}.ltl .lt-img img{height:100%;aspect-ratio:auto;min-height:320px}.ltl .lt-b{padding:24px}}
 .lt-more{text-align:center;margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}.lt-more p{width:100%;margin:0 0 6px;color:var(--mid)}
+/* Latest: compact side-by-side cards */
+.ltl{max-width:760px;gap:16px}
+.ltl .lt{flex-direction:row}
+.ltl .lt-img{flex:0 0 34%;max-width:220px}
+.ltl .lt-img img{height:100%;aspect-ratio:auto;min-height:0;object-fit:cover;object-position:center}
+.ltl .lt-b{padding:14px 16px;gap:4px}
+.ltl .lt h3{font-size:1.02rem}
+.ltl .lt p{font-size:.88rem;line-height:1.55;margin:2px 0 4px}
+@media(min-width:760px){.ltl .lt-img{flex-basis:220px}.ltl .lt-img img{min-height:0}.ltl .lt-b{padding:18px 22px}.ltl .lt h3{font-size:1.15rem}.ltl .lt p{font-size:.93rem}}
+.ltl .lt{align-items:flex-start}
+
+.ltl .lt-img img{height:auto;aspect-ratio:4/5;min-height:0}
+.ltl .lt-img{flex:0 0 38%;max-width:220px}
+@media(max-width:759px){.lth .lt{flex-direction:row;align-items:flex-start}.lth .lt-img{flex:0 0 38%}.lth .lt-b{padding:12px 14px}.lth .lt h3{font-size:.98rem}}
