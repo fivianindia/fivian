@@ -214,3 +214,12 @@ footer h2{margin-bottom:4px}
 .ltl .lt-img img{height:auto;aspect-ratio:4/5;min-height:0}
 .ltl .lt-img{flex:0 0 38%;max-width:220px}
 @media(max-width:759px){.lth .lt{flex-direction:row;align-items:flex-start}.lth .lt-img{flex:0 0 38%}.lth .lt-b{padding:12px 14px}.lth .lt h3{font-size:.98rem}}
+/* Latest v3: 4 per row on laptop */
+@media(min-width:900px){
+.lth,.ltl{grid-template-columns:repeat(4,1fr);gap:18px;max-width:1100px}
+.ltl .lt,.lth .lt{flex-direction:column}
+.ltl .lt-img,.lth .lt-img{flex:none;max-width:none}
+.ltl .lt-img img,.lth .lt-img img{width:100%;height:auto;aspect-ratio:4/5;min-height:0}
+.ltl .lt-b,.lth .lt-b{padding:14px 16px 16px}
+.ltl .lt h3,.lth .lt h3{font-size:1rem}
+.ltl .lt p{font-size:.86rem}}
